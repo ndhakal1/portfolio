@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nabin Dhakal | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ===== Navigation ===== -->
+  <header class="site-header">
+    <nav class="nav container">
+      <a class="logo" href="#">Nabin</a>
+      <input id="nav-toggle" type="checkbox" />
+      <label for="nav-toggle" class="burger" aria-label="Toggle menu">☰</label>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certifications">Experience</a></li>
+        <li><a href="#contact" class="btn btn-sm">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===== Hero ===== -->
+  <section id="hero" class="hero">
+    <div class="container hero__inner">
+      <div class="hero__text">
+        <p class="eyebrow">Hello, I’m</p>
+        <h1>Nabin Dhakal</h1>
+        <p class="tagline">CS student • Web & AI Enthusiast</p>
+        <div class="hero__cta">
+          <a class="btn" href="#projects">View Projects</a>
+          <a class="btn btn-ghost" href="mailto:ndhakal1@leomail.tamuc.edu">Email Me</a>
+        </div>
+      </div>
+      <div class="hero__media">
+        <img src="images/profile.jpg" alt="Nabin Dhakal portrait" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== About ===== -->
+  <section id="about" class="section">
+    <div class="container grid-2">
+      <div>
+        <h2>About Me</h2>
+        <p>
+          I’m Nabin Dhakal, a CS student who enjoys building clean, responsive web pages and
+          exploring practical AI. I focus on approachable UX, readable code, and turning ideas
+          into working demos.
+        </p>
+        <ul class="pill-list">
+          <li>HTML/CSS</li><li>JavaScript</li><li>React</li><li>Python</li><li>Git/GitHub</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>What I’m into</h3>
+        <ul class="list-check">
+          <li>Front-end dev & simple, fast UIs</li>
+          <li>AI apps with real-world impact</li>
+          <li>Learning by building & shipping</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Projects ===== -->
+  <section id="projects" class="section section-alt">
+    <div class="container">
+      <h2>Projects</h2>
+      <div class="cards">
+        <!-- Project 1 -->
+        <article class="card project">
+          <img src="images/project1.png" alt="Portfolio project screenshot" />
+          <div class="card-body">
+            <h3>Personal Portfolio</h3>
+            <p>Responsive single-page portfolio with semantic HTML, modern CSS, and smooth navigation.</p>
+            <div class="tags">
+              <span>HTML</span><span>CSS</span><span>GitHub Pages</span>
+            </div>
+            <div class="actions">
+              <a class="btn btn-sm" href="#" target="_blank" rel="noopener">Live</a>
+              <a class="btn btn-sm btn-ghost" href="https://github.com/ndhakal1" target="_blank" rel="noopener">Code</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="card project">
+          <img src="images/project2.png" alt="AI demo screenshot" />
+          <div class="card-body">
+            <h3>AI Health Demo</h3>
+            <p>Concept app showing risk-prediction workflow and chatbot Q&A for health education.</p>
+            <div class="tags">
+              <span>Python</span><span>Streamlit</span><span>LLM</span>
+            </div>
+            <div class="actions">
+              <a class="btn btn-sm btn-ghost" href="#" target="_blank" rel="noopener">Case Study</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="card project">
+          <img src="images/project3.png" alt="React widgets screenshot" />
+          <div class="card-body">
+            <h3>React Widgets</h3>
+            <p>Mini components library (cards, tabs, forms) used across class assignments.</p>
+            <div class="tags">
+              <span>React</span><span>Vite</span><span>Components</span>
+            </div>
+            <div class="actions">
+              <a class="btn btn-sm btn-ghost" href="#" target="_blank" rel="noopener">Repo</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Experience (Internship) ===== -->
+  <section id="certifications" class="section">
+    <div class="container">
+      <h2>Experience</h2>
+      <ul class="timeline">
+        <li>
+          <span class="dot"></span>
+          <div class="timeline-card">
+            <h3>AI Intern — Northshow AI</h3>
+            <p>
+              Worked on medical-AI applications from detecting cancer polyps and predicting health risks
+              to building advanced chatbots, recommendation systems, and multimodal systems that integrate
+              text, images, and audio.
+            </p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===== Contact ===== -->
+  <section id="contact" class="section section-alt">
+    <div class="container grid-2">
+      <div>
+        <h2>Get in Touch</h2>
+        <p>
+          I’m open to internships and collabs. Email is best, and you can also find me on GitHub.
+        </p>
+        <p><strong>Email:</strong>
+          <a href="mailto:ndhakal1@leomail.tamuc.edu">ndhakal1@leomail.tamuc.edu</a>
+        </p>
+        <p><strong>GitHub:</strong>
+          <a href="https://github.com/ndhakal1" target="_blank" rel="noopener">github.com/ndhakal1</a>
+        </p>
+      </div>
+      <form class="card form" onsubmit="event.preventDefault(); alert('Thanks! This demo form does not send yet.');">
+        <label>
+          Name
+          <input type="text" placeholder="Your name" required />
+        </label>
+        <label>
+          Email
+          <input type="email" placeholder="you@example.com" required />
+        </label>
+        <label>
+          Message
+          <textarea rows="5" placeholder="Say hello..." required></textarea>
+        </label>
+        <button class="btn" type="submit">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <small>© <span id="year"></span> Nabin Dhakal — All rights reserved.</small>
+      <a href="#hero" class="back-to-top">↑ Back to top</a>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
